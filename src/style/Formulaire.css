@@ -1,0 +1,13 @@
+.formulaire{
+    display: table;
+
+}
+label{
+    text-decoration: overline;
+}
+
+input{
+    text-emphasis: none;
+    border: none;
+    
+}

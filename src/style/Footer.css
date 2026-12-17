@@ -1,0 +1,11 @@
+footer{
+    color: turquoise;
+    align-items: center;
+    position: absolute;
+}
+
+p{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
